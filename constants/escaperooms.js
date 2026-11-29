@@ -180,10 +180,10 @@ export const escaperooms = [
     theme_es: "alfabetización mediática",
     theme_fi: "medialukutaito",
     theme_sr: "medijska pismenost",
-    title_en: "LASTCHANCE",
-    title_es: "LASTCHANCE",
-    title_fi: "LASTCHANCE",
-    title_sr: "LASTCHANCE",
+    title_en: "Last Chance",
+    title_es: "Última oportunidad",
+    title_fi: "Viimeinen mahdollisuus",
+    title_sr: "Poslednja šansa",
     duration_en: "40 minutes",
     duration_es: "40 minutos",
     duration_fi: "40 minuuttia",
@@ -275,8 +275,8 @@ export const escaperooms = [
         tag : "Docs",
         resourceLink_es : "/documents/ER3/ES_ENDGAME_ER3_TeachingMaterials.pdf",
         resourceLink_en : "/documents/ER3/EN_ENDGAME_ER3_TeachingMaterials.pdf",
-        resourceLink_sr : "/documents/ER3/EN_ENDGAME_ER3_TeachingMaterials.pdf",
-        resourceLink_fi : "/documents/ER3/EN_ENDGAME_ER3_TeachingMaterials.pdf"
+        resourceLink_sr : "/documents/ER3/SR_ENDGAME_ER3_TeachingMaterials.pdf",
+        resourceLink_fi : "/documents/ER3/FI_ENDGAME_ER3_TeachingMaterials.pdf"
       }
     ]
   },
