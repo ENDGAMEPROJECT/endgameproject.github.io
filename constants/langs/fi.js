@@ -5,6 +5,7 @@ export const fi = {
     escaperooms: "Pakohuoneet",
     events: "Tapahtumat ja uutiset",
     research: "Tutkimus ja vaikutus",
+    partners: "Kumppanit",
   },
   header: {
     publicationstab: "Tutkimus",
@@ -107,5 +108,11 @@ export const fi = {
   buttons: {
     toggleMore: "Katso lisää",
     toggleLess: "Nähdä vähemmän",
+  },
+  partnersPage: {
+    title: "Kumppanit",
+    about: "Tietoa organisaatiosta",
+    previousProjects: "Aiemmat hankkeet",
+    members: "Hankkeen Jäsenet",
   },
 };

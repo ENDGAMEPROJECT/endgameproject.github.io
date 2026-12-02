@@ -94,6 +94,7 @@ main {
     --background200: #FAFAFA;
     --foreground: #131313;
     --text: #131313;
+    --textLessContrast: #292929;
     --textInverse: #fafafa;
 
     --primary950: #D7FEF9;  /*50*/
@@ -154,6 +155,7 @@ main {
 
     --foreground: #FAFAFA;
     --text: #fafafa;
+      --textLessContrast:#cacecf;
     --textInverse: #131313;
 
     --primary950: #002e34;

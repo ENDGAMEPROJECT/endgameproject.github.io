@@ -122,8 +122,9 @@ module.exports = {
 
         myForeground: "var(--foreground)",
         myText: "var(--text)",
+        myTextLessContrast: "var(--textLessContrast)",
         myTextInverse: "var(--textInverse)",
-
+ myTextLessContrastInverse: "var(--textLessContrast)",
 
         myPrimary: "var(--primary400)",
         primary50: "var(--primary50)",
@@ -137,6 +138,7 @@ module.exports = {
         primary800: "var(--primary800)",
         primary900: "var(--primary900)",
         primary950: "var(--primary950)",
+  
 
         secondary50: "var(--secondary50)",
         secondary100: "var(--secondary100)",

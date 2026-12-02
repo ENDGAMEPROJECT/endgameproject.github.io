@@ -5,6 +5,7 @@ export const sr = {
     escaperooms: "Sobe za bekstvo",
     events: "Događaji i vesti",
     research: "Rezultati", // Istraživanje i uticaj
+    partners: "Partneri",
   },
   header: {
     publicationstab: "Istraživanje",
@@ -107,5 +108,11 @@ export const sr = {
   buttons: {
     toggleMore: "Vidi više",
     toggleLess: "Vidi manje",
+  },
+  partnersPage: {
+    title: "Partneri",
+    about: "O organizaciji",
+    previousProjects: "Prethodni projekti",
+    members: "Članovi Projekta",
   },
 };

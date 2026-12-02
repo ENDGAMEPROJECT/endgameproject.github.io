@@ -5,6 +5,7 @@ export const es = {
     escaperooms: "Escape rooms",
     events: "Eventos y noticias",
     research: "Resultados", // Investigación e impacto
+    partners: "Socios",
   },
   header: {
     publicationstab: "Publicaciones",
@@ -133,5 +134,11 @@ export const es = {
       text: "¿Tienes cualquier duda? Escríbenos a",
       text2: "y te damos soporte o te ayudamos en lo que necesites.",
     },
+  },
+  partnersPage: {
+    title: "Socios",
+    about: "Sobre la organización",
+    previousProjects: "Proyectos anteriores",
+    members: "Miembros en el Projecto",
   },
 };
