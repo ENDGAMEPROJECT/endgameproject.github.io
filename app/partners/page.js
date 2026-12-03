@@ -182,7 +182,7 @@ export default function Partners() {
           style={{ top: -TITLE_OVERLAP, bottom: navHeight }}
         >
           <div
-            className="sticky bg-background300 pointer-events-auto"
+            className="md:sticky bg-background300 pointer-events-auto"
             style={{
               top: headerBottom - TITLE_OVERLAP,
               paddingTop: TITLE_OVERLAP,
@@ -200,10 +200,11 @@ export default function Partners() {
         </div>
         <main className="flex flex-col md:flex-row md:min-h-[80dvh]">
           {/* *********SIDE MENU********* */}
-          {/* sticky right below the title; on desktop it fills the rest of the screen height */}
+          {/* desktop: sticky right below the title and fills the rest of the screen height.
+              mobile: not sticky (scrolls with the page) and the buttons wrap onto several lines */}
           <nav
             ref={navRef}
-            className="sticky z-30 self-start w-full md:w-72 lg:w-96 shrink-0 md:h-[var(--sidebar-h)] overflow-y-auto bg-background300 border-grey700 border-b md:border-b-0 md:border-r"
+            className="md:sticky z-30 self-start w-full md:w-72 lg:w-80 xl:w-96  2xl:w-[470px] 2xl:ml-12 shrink-0 md:h-[var(--sidebar-h)] overflow-y-auto bg-background300 "
             style={{
               top: headerBottom + TITLE_HEIGHT,
               "--sidebar-h": `calc(100dvh - ${headerBottom + TITLE_HEIGHT}px)`,
@@ -211,7 +212,7 @@ export default function Partners() {
           >
             {/* each entity is a separate card; the selected one is tinted with the
                 primary colour, outlined, and its text and arrow are primary */}
-            <ul className="flex md:flex-col gap-2 p-3 overflow-x-auto">
+            <ul className="flex flex-wrap md:flex-col md:flex-nowrap gap-2 p-3">
               {partnerOrder.map((id) => {
                 const isActive = id === selectedId;
                 return (
@@ -221,14 +222,17 @@ export default function Partners() {
                       onClick={() => setSelectedId(id)}
                       aria-current={isActive ? "true" : undefined}
                       className={cn(
-                        "w-full flex items-center justify-between gap-4 px-6 py-4 rounded-md text-left text-lg font-title transition-colors whitespace-nowrap",
+                        "w-full flex items-center justify-between gap-4 px-4 py-2 md:px-6 md:py-4 rounded-md text-left text-lg font-title transition-colors whitespace-nowrap",
                         isActive
-                          ? "font-bold text-myPrimary bg-primary/25 ring-2 ring-myText"
+                          ? "font-bold text-myPrimary bg-primary/25 "
                           : "text-myText bg-background200 [.dark_&]:bg-background400 hover:text-myPrimary",
                       )}
                     >
                       {partners[id].shortname || partners[id].name}
-                      <ChevronRight fontSize="small" />
+                      {/* arrow only on desktop */}
+                      <span className="hidden md:inline-flex">
+                        <ChevronRight fontSize="small" />
+                      </span>
                     </button>
                   </li>
                 );
@@ -240,14 +244,21 @@ export default function Partners() {
           <section className="flex-1 min-w-0 standard_margin flex flex-col gap-8">
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div className="flex flex-col gap-3 mb-4">
-                {logo && (
-                  <img
-                    src={logo}
-                    alt={name}
-                    className="w-auto max-w-full object-contain self-start"
-                    style={logoStyle(selectedId)}
+                {/* on mobile the flag goes next to the logo; on desktop, next to the name */}
+                <div className="flex items-center gap-4 justify-between ">
+                  {logo && (
+                    <img
+                      src={logo}
+                      alt={name}
+                      className="w-auto max-w-full min-w-0 object-contain"
+                      style={logoStyle(selectedId)}
+                    />
+                  )}
+                  <Flag
+                    country={partner.country}
+                    className="md:hidden h-8 w-12"
                   />
-                )}
+                </div>
                 {/* flag uses the title's font size (1em) */}
                 <div className="flex items-center gap-3 text-32 sm:text-36">
                   <Heading level="h2" className="text-myText text-left mb-0">
@@ -255,7 +266,7 @@ export default function Partners() {
                   </Heading>
                   <Flag
                     country={partner.country}
-                    className="h-[1em] w-[1.5em] ml-2"
+                    className="hidden md:block h-[1em] w-[1.5em] ml-2"
                   />
                 </div>
                 {/* website tag: opens the partner's website in a new tab */}
